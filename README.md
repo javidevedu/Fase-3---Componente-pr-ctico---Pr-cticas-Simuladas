@@ -1,2 +1,3 @@
-# Fase-3---Componente-pr-ctico---Pr-cticas-Simuladas
-APP COMPLETA – PYTHON
+Para inicializarla es importante primero con Bash ejecutar: 
+
+pip install tkcalendar
